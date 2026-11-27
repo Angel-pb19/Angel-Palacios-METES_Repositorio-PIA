@@ -64,7 +64,7 @@ Coeficientes de correlacion
 
 #Examen final 11/11/2026
 
-![Grafica de contribuciones](Grafica de contribuciones.png)
+<img width="977" height="591" alt="Grafica de contribuciones" src="https://github.com/user-attachments/assets/1782f537-68a8-406e-b261-5cc4aaff3a4d" />
 
 📆 Cronograma de trabajos del curso
 A continuación se listan las entregas y prácticas en el orden en que se llevaron a cabo:
