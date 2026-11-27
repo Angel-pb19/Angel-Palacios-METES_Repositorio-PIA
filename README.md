@@ -64,3 +64,4 @@ Coeficientes de correlacion
 
 #Examen final 11/11/2026
 
+![Grafica de contribuciones](contribuciones.PNG)
