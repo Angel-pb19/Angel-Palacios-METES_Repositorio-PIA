@@ -64,4 +64,39 @@ Coeficientes de correlacion
 
 #Examen final 11/11/2026
 
-![Grafica de contribuciones](contribuciones.png)
+![Grafica de contribuciones](Grafica de contribuciones.png)
+
+📆 Cronograma de trabajos del curso
+A continuación se listan las entregas y prácticas en el orden en que se llevaron a cabo:
+
+Inicio en R y GitHub: preparación del espacio de trabajo y puesta en marcha del repositorio.
+
+Sesiones de laboratorio: resolución de casos prácticos y procesamiento de información sobre fertilizantes.
+
+Práctica de correlación: uso de técnicas estadísticas para examinar cómo se vinculan distintas variables.
+
+Actividad sobre correlación: solución de problemas aplicados mediante R.
+
+Modelos de regresión lineal: construcción e interpretación de ajustes lineales entre variables.
+
+Entrega 6: elaboración de problemas prácticos centrados en regresión lineal.
+
+Examen parcial: puesta en práctica de los temas revisados hasta ese punto del curso.
+
+Segundo examen: resolución de problemas y cálculos estadísticos.
+
+Pruebas de hipótesis: ejecución de métodos de inferencia estadística.
+
+Aviso: Este listado reúne los archivos disponibles hasta la fecha y podría no incluir todas las tareas completadas a lo largo del semestre.
+
+💻 Recursos tecnológicos
+R: lenguaje empleado para el procesamiento y análisis estadístico de datos.
+
+RStudio: interfaz de trabajo utilizada para escribir y ejecutar código en R.
+
+Git: herramienta para llevar el control de versiones del proyecto.
+
+GitHub: servicio en la nube donde se aloja y organiza el repositorio.
+
+📝 Seguimiento del proyecto
+Cada actualización en el repositorio queda registrada a través de commits con descripciones claras, lo que facilita rastrear qué se modificó y cómo avanzó el trabajo a lo largo del curso.
